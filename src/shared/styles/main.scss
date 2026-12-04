@@ -1,0 +1,87 @@
+// Кольори — CSS-змінні, щоб темна тема лише перевизначала їх
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --border: #e2e5ea;
+  --text: #1c2024;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --success: #15803d;
+  --danger: #dc2626;
+  --warning: #b45309;
+}
+
+// Темна тема: клас на <html> ставить ThemeToggle
+.theme-dark {
+  --bg: #111316;
+  --surface: #1b1e23;
+  --border: #2d3138;
+  --text: #e8eaed;
+  --muted: #9aa1ab;
+  --primary: #5b8def;
+  --success: #4ade80;
+  --danger: #f87171;
+  --warning: #fbbf24;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--primary);
+}
+
+// Спільні стилі полів форм
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  &__label {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  &__input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+
+    &:focus {
+      outline: 2px solid var(--primary);
+      outline-offset: -1px;
+    }
+
+    &--invalid {
+      border-color: var(--danger);
+    }
+  }
+
+  &__error {
+    font-size: 0.85rem;
+    color: var(--danger);
+  }
+}
+
+// Спільна «картка»
+.card {
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}

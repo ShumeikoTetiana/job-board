@@ -1,0 +1,15 @@
+.job-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  &__search {
+    flex: 1 1 240px;
+    width: auto;
+  }
+
+  &__select {
+    flex: 0 1 200px;
+    width: auto;
+  }
+}

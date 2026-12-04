@@ -1,0 +1,75 @@
+.application-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  &__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__title {
+    color: var(--text);
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--primary);
+    }
+  }
+
+  &__meta {
+    margin: 2px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  &__status {
+    flex-shrink: 0;
+    padding: 2px 12px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 0.85rem;
+
+    &--applied {
+      color: var(--primary);
+    }
+
+    &--interview {
+      color: var(--warning);
+    }
+
+    &--offer {
+      color: var(--success);
+    }
+
+    &--rejected {
+      color: var(--danger);
+    }
+  }
+
+  &__note {
+    margin: 0;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+}

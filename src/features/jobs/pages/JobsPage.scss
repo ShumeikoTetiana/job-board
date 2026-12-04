@@ -1,0 +1,21 @@
+.jobs-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__title {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+
+  &__count {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
